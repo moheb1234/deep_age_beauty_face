@@ -9,7 +9,7 @@ beauty_model = load_model('models/facial_model.keras')
 face_model = cv2.CascadeClassifier('models/haarcascade_frontalface_alt2.xml')
 age_model = load_model('models/age_model.keras')
 
-beauty_map = {0:'ugly' , 1:'Bad' , 2: 'Good' , 3:'Beautiful' , 4: 'God'}
+beauty_map = {0:'Unattractive 😶' , 1:'Plain 😐' , 2: 'Good 🙂' , 3:'Hot 🔥' , 4: 'Goddess 👑'}
 
 def image_read(downloaded_file):
     image_bytes = io.BytesIO(downloaded_file)
